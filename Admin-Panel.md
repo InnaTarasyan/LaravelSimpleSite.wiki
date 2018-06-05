@@ -1,4 +1,5 @@
 _Admin Panel_ is used for data management<br/>
+Panel Admin - /admin <br/>
 
 _All Pages_<br/>
 ![All Pages](https://i.imgur.com/SSn88Ph.png)
